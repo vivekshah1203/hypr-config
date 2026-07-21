@@ -1,0 +1,27 @@
+/* Colors Design System Tokens */
+* {
+    --bg-base: #1A1B26;
+    --bg-surface: rgba(36, 40, 59, 0.95);
+    --bg-surface-hover: rgba(47, 53, 73, 0.95);
+    --bg-raised: rgba(47, 53, 73, 0.6);
+    --bg-accent: #7AA2F7;
+    --bg-accent-hover: #BB9AF7;
+    --bg-accent-muted: rgba(122, 162, 247, 0.15);
+
+    --fg-base: #C0CAF5;
+    --fg-muted: #565F89;
+    --fg-accent: #7AA2F7;
+
+    --border-color: rgba(192, 202, 245, 0.08);
+    --border-subtle: rgba(192, 202, 245, 0.05);
+    --border-active: #7AA2F7;
+
+    --color-danger: #F7768E;
+    --color-danger-bg: rgba(247, 118, 142, 0.15);
+    --color-success: #9ECE6A;
+    --color-success-bg: rgba(158, 206, 106, 0.15);
+    --color-warning: #f9e2af;
+    --color-secondary: #BB9AF7;
+
+    --shadow-popup: 0 4px 16px rgba(0, 0, 0, 0.35), 0 1px 4px rgba(0, 0, 0, 0.2);
+}

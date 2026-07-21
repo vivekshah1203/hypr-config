@@ -1,0 +1,19 @@
+/* Power module styles */
+.power-popup {
+    /* Content-driven sizing — no fixed min-width */
+}
+
+.shutdown-btn label,
+.shutdown-btn image {
+    color: var(--color-danger);
+}
+
+.lock-btn label,
+.lock-btn image {
+    color: var(--color-warning);
+}
+
+.signout-btn label,
+.signout-btn image {
+    color: var(--bg-accent);
+}

@@ -1,0 +1,6 @@
+/* Volume module styles */
+.volume-popup-error {
+    color: var(--color-danger);
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-sm);
+}

@@ -1,0 +1,68 @@
+/* Bar styles */
+.Bar {
+    background-color: var(--bg-base);
+    border-bottom: 1px solid var(--border-color);
+    padding: var(--bar-padding-y) var(--bar-padding-x);
+    font-family: var(--font-family);
+    font-size: var(--font-size-base);
+    color: var(--fg-base);
+}
+
+.centerbox {
+    padding: 0;
+    margin: 0;
+}
+
+/* All bar buttons: enforce compact sizing */
+.Bar button,
+.Bar menubutton {
+    min-width: 28px;
+    min-height: 28px;
+    padding: 0;
+    margin: 2px;
+    border-radius: var(--radius-sm);
+}
+
+.Bar image {
+    min-width: 16px;
+    min-height: 16px;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Status Bar Button — canonical style for every bar icon */
+.status-button {
+    min-width: 28px;
+    min-height: 28px;
+    padding: 0;
+    margin: 2px;
+    border-radius: var(--radius-sm);
+    background-color: transparent;
+    border: none;
+    transition: background-color var(--transition-fast);
+}
+
+.status-button:hover {
+    background-color: var(--bg-surface-hover);
+}
+
+.status-button:active {
+    background-color: var(--bg-raised);
+    transition: background-color var(--transition-press);
+}
+
+.status-button.active {
+    background-color: var(--bg-accent-muted);
+    color: var(--fg-accent);
+}
+
+/* Status Icon — 16px for every bar icon */
+.status-icon {
+    min-width: 16px;
+    min-height: 16px;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    color: inherit;
+}

@@ -1,0 +1,16 @@
+/* Spacing, Margins, and Corner Radii Design System Tokens */
+* {
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 12px;
+    --spacing-lg: 16px;
+
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+
+    --bar-padding-y: 2px;
+    --bar-padding-x: 6px;
+    --widget-padding-y: 4px;
+    --widget-padding-x: 4px;
+}

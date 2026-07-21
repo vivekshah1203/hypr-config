@@ -1,0 +1,12 @@
+/* Active window module styles */
+.active-window {
+    padding: var(--widget-padding-y) var(--widget-padding-x);
+    border-radius: var(--radius-sm);
+    background-color: transparent;
+}
+
+.active-window-label {
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-sm);
+    color: var(--fg-base);
+}

@@ -1,0 +1,76 @@
+/* Bluetooth module styles */
+
+/* Status bar — state-based icon styling */
+.status-button.connected image {
+    color: var(--bg-accent);
+}
+
+.status-button.error image {
+    color: var(--color-danger);
+}
+
+.status-button.scanning image,
+.status-button.connecting image {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+/* Popup */
+.bluetooth-power-row {
+    margin-bottom: var(--spacing-xs);
+}
+
+.bluetooth-error-banner {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-danger-bg);
+    color: var(--color-danger);
+    font-size: var(--font-size-sm);
+}
+
+.bluetooth-status-message label {
+    color: var(--fg-muted);
+    padding: var(--spacing-md);
+}
+
+/* Device rows */
+.bluetooth-device-row {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--radius-sm);
+    transition: background-color var(--transition-fast);
+}
+
+.bluetooth-device-row:hover {
+    background-color: var(--bg-surface-hover);
+}
+
+.bluetooth-device-icon {
+    font-size: var(--font-size-lg);
+}
+
+.bluetooth-device-name {
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-sm);
+}
+
+.bluetooth-section-more {
+    color: var(--fg-muted);
+    font-size: var(--font-size-sm);
+}
+
+.bluetooth-confirm-row {
+    padding: var(--spacing-xs);
+}
+
+/* Pairing request banner */
+.bluetooth-pairing-banner {
+    padding: var(--spacing-sm);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-danger-bg);
+    border: 1px solid var(--bg-accent);
+    margin-bottom: var(--spacing-sm);
+}
+
+.pairing-message {
+    font-size: var(--font-size-sm);
+    color: var(--fg-muted);
+}

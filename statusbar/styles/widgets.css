@@ -1,0 +1,53 @@
+/* Widgets Standard Styling */
+button,
+menubutton {
+    min-height: 28px;
+    min-width: 28px;
+    border-radius: var(--radius-sm);
+    border: 1px solid transparent;
+    background-color: transparent;
+    color: var(--fg-base);
+    padding: var(--widget-padding-y) var(--widget-padding-x);
+    margin: 2px;
+    transition: background-color var(--transition-fast);
+}
+
+button:hover,
+menubutton:hover {
+    background-color: var(--bg-surface-hover);
+}
+
+button:active,
+menubutton:active {
+    background-color: var(--bg-raised);
+}
+
+/* Consistent icon sizing */
+image {
+    min-width: 16px;
+    min-height: 16px;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+label {
+    margin: 0;
+    padding: 0;
+}
+
+entry {
+    background-color: var(--bg-surface-hover);
+    color: var(--fg-base);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    padding: var(--spacing-xs) var(--spacing-sm);
+}
+
+entry:focus {
+    border-color: var(--bg-accent);
+}
+
+scrolledwindow {
+    background-color: transparent;
+}

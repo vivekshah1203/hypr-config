@@ -1,0 +1,23 @@
+{
+  "name": "ags-statusbar",
+  "version": "0.1.0",
+  "description": "A modular AGS 3.1.0 status bar for Hyprland",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit"
+  },
+  "keywords": [
+    "ags",
+    "astal",
+    "hyprland",
+    "gtk4",
+    "gjs",
+    "typescript"
+  ],
+  "author": "vicky",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}
