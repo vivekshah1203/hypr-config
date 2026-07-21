@@ -1,0 +1,67 @@
+/* SwayNC Notification Center Styling */
+@define-color cc-bg rgba(30, 30, 46, 0.95);
+@define-color noti-bg rgba(24, 24, 37, 0.90);
+@define-color noti-border rgba(51, 204, 255, 0.8);
+@define-color text-color #cdd6f4;
+
+* {
+  font-family: "JetBrains Mono", sans-serif;
+}
+
+.notification-row {
+  outline: none;
+}
+
+.notification-row:focus,
+.notification-row:hover {
+  background: transparent;
+}
+
+.notification {
+  border-radius: 10px;
+  margin: 6px 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  padding: 0;
+  border: 1px solid @noti-border;
+  background: @noti-bg;
+}
+
+.notification-content {
+  background: transparent;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.close-button {
+  background: #f38ba8;
+  color: #11111b;
+  text-shadow: none;
+  padding: 0;
+  border-radius: 100%;
+  margin-top: 5px;
+  margin-right: 5px;
+  box-shadow: none;
+  border: none;
+  min-width: 24px;
+  min-height: 24px;
+}
+
+.control-center {
+  background: @cc-bg;
+  border: 2px solid @noti-border;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.widget-title {
+  color: @text-color;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.widget-dnd {
+  color: @text-color;
+  font-weight: bold;
+}
+
+/* TODO: Add custom styling for MPRIS media player widget and volume sliders */
